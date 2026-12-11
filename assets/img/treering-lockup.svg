@@ -1,14 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
 <rect width="1600" height="500" fill="#262626"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#B91C1C">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
-<rect x="217" y="86" width="929" height="330" fill="none" stroke="#7A7A7A" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="217" y="78" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#7A7A7A" text-anchor="start" font-weight="400">CLEAR SPACE — 1 PORTAL-HEIGHT</text>
-<circle cx="405" cy="251" r="55" fill="none" stroke="#A3A3A3" stroke-width="5"/><circle cx="405" cy="251" r="40" fill="none" stroke="#A3A3A3" stroke-width="5"/><circle cx="405" cy="251" r="26" fill="none" stroke="#A3A3A3" stroke-width="5"/><circle cx="405" cy="251" r="14" fill="none" stroke="#A3A3A3" stroke-width="5"/><circle cx="405" cy="251" r="7" fill="#B91C1C"/>
-<text textLength="480" lengthAdjust="spacingAndGlyphs" x="520" y="312" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="170" letter-spacing="-3" fill="#A3A3A3" text-anchor="start" font-weight="700">SKOG</text>
-<text x="1016" y="222" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" fill="#A3A3A3">®</text>
-<line x1="459" y1="345" x2="520" y2="345" stroke="#B91C1C" stroke-width="2"/><line x1="459" y1="339" x2="459" y2="351" stroke="#B91C1C" stroke-width="2"/><line x1="520" y1="339" x2="520" y2="351" stroke="#B91C1C" stroke-width="2"/>
-<text x="490" y="372" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#B91C1C" text-anchor="middle" font-weight="400">0.5X</text>
-<line x1="300" y1="196" x2="300" y2="306" stroke="#B91C1C" stroke-width="2"/><line x1="294" y1="196" x2="306" y2="196" stroke="#B91C1C" stroke-width="2"/><line x1="294" y1="306" x2="306" y2="306" stroke="#B91C1C" stroke-width="2"/>
-<text x="278" y="251" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#B91C1C" text-anchor="middle" transform="rotate(-90 278 251)">1.0X = PORTAL HEIGHT</text>
-<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#B0B0B0" text-anchor="start" font-weight="400">PORTAL 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · MIN. 16 PX / 6 MM</text>
+<rect x="6" y="6" width="1588" height="488" fill="none" stroke="#A3A3A3" stroke-width="1.5"/><circle cx="1508" cy="92" r="6" fill="#B91C1C"/> <circle cx="1508" cy="92" r="66" fill="none" stroke="#A3A3A3" stroke-width="1" opacity="0.9"/><circle cx="1508" cy="92" r="50" fill="none" stroke="#A3A3A3" stroke-width="1" opacity="0.74"/><circle cx="1508" cy="92" r="34" fill="none" stroke="#A3A3A3" stroke-width="1" opacity="0.5800000000000001"/><circle cx="1508" cy="92" r="18" fill="none" stroke="#A3A3A3" stroke-width="1" opacity="0.42000000000000004"/>
+
+<text x="64" y="52" font-family="'IBM Plex Mono', monospace" font-size="15" letter-spacing="2.5" fill="#B91C1C">FIG 02.1 — LOGO LOCKUP — CONSTRUCTION · CLEAR SPACE 0.5X</text>
+<rect x="120" y="110" width="300" height="300" fill="none" stroke="#A3A3A3" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="270" cy="260" r="56.0" fill="none" stroke="#EDEDED" stroke-width="3.5"/><circle cx="270" cy="260" r="42.0" fill="none" stroke="#EDEDED" stroke-width="2.0"/><circle cx="270" cy="260" r="28.0" fill="none" stroke="#EDEDED" stroke-width="2.0"/><circle cx="270" cy="260" r="14.0" fill="none" stroke="#EDEDED" stroke-width="2.0"/><circle cx="270" cy="260" r="6.0" fill="#B91C1C"/>
+<text x="120" y="440" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8F8F8F" text-anchor="start" font-weight="400"></text>
+<text x="270" y="445" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8F8F8F" text-anchor="middle" font-weight="400">0.5X CLEAR SPACE ON ALL SIDES</text>
+<line x1="120" y1="96" x2="420" y2="96" stroke="#B91C1C" stroke-width="1.5"/><line x1="120" y1="90" x2="120" y2="102" stroke="#B91C1C" stroke-width="1.5"/><line x1="420" y1="90" x2="420" y2="102" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="270" y="84" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#B91C1C" text-anchor="middle" font-weight="400">1.0X</text>
+<text x="560" y="250" font-family="'Archivo', sans-serif" font-size="110" letter-spacing="2" fill="#EDEDED" text-anchor="start" font-weight="800">SKOG</text>
+<text x="560" y="300" font-family="'Archivo', sans-serif" font-size="34" letter-spacing="6" fill="#A3A3A3" text-anchor="start" font-weight="700">TIMBERLINE.</text>
+<line x1="520" y1="150" x2="1540" y2="150" stroke="#A3A3A3" stroke-width="0.75" opacity="0.35"/>
+<line x1="520" y1="200" x2="1540" y2="200" stroke="#A3A3A3" stroke-width="0.75" opacity="0.35"/>
+<line x1="520" y1="250" x2="1540" y2="250" stroke="#A3A3A3" stroke-width="0.75" opacity="0.35"/>
+<line x1="520" y1="300" x2="1540" y2="300" stroke="#A3A3A3" stroke-width="0.75" opacity="0.35"/>
+<line x1="520" y1="350" x2="1540" y2="350" stroke="#A3A3A3" stroke-width="0.75" opacity="0.35"/>
+<text x="1540" y="440" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8F8F8F" text-anchor="end" font-weight="400">GRID 8 PT · BASELINE 50</text>
+<text x="64" y="472" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="1.5" fill="#8F8F8F" text-anchor="start" font-weight="400">LOCKUP NEVER SET SMALLER THAN 24 MM · NEVER RE-DRAWN, ONLY SCALED</text>
 </svg>
